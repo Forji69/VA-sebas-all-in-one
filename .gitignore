@@ -1,0 +1,18 @@
+# gebaute Einzeldatei — wird aus den Quellen erzeugt
+dist/
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
+
+# Editoren
+.vscode/
+.idea/
+*.swp
+
+# Nichts mit Zugangsdaten gehört in dieses Repository.
+# Schlüssel für die lizenzierten Übersetzungen liegen im Browser,
+# Serverpasswörter in der .env auf dem Server selbst.
+.env
+*.key
+secrets.*

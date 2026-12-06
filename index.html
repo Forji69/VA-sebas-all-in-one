@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Sebas All-in-One</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<div class="bar">
+  <button class="icon" id="menuBtn" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <div class="wordmark"><b>Sebas All-in-One</b><span id="barSub">alles an einem Ort</span></div>
+  <button class="ref-btn" id="refBtn" aria-haspopup="dialog"><span id="refName">John</span><i id="refNo">1</i></button>
+  <div class="chapnav" id="chapNav">
+    <button class="icon" id="prevTop" title="Previous chapter" aria-label="Previous chapter"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="icon" id="nextTop" title="Next chapter" aria-label="Next chapter"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <div class="grow"></div>
+  <div class="icons">
+    <button class="icon" id="searchBtn" title="Search (/)" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+    <button class="icon" id="sizeBtn" title="Text size" aria-label="Text size"><svg viewBox="0 0 24 24"><path d="M4 18L9 6l5 12M5.6 14h6.8M15.5 18l3-8 3 8M16.4 15.5h4.2"/></svg></button>
+    <button class="icon" id="themeBtn" title="Light or dark" aria-label="Light or dark"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4a8.2 8.2 0 100 20 8 8 0 0010.5-9.5z"/></svg></button>
+    <button class="icon" id="setBtn" title="Settings" aria-label="Settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 14.6a1.6 1.6 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.6 1.6 0 00-2.7 1.1v.2a2 2 0 11-4 0v-.1a1.6 1.6 0 00-2.7-1.2l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.6 1.6 0 00-1.1-2.7H3.5a2 2 0 110-4h.1a1.6 1.6 0 001.2-2.7l-.1-.1a2 2 0 112.8-2.8l.1.1a1.6 1.6 0 002.7-1.1V3.5a2 2 0 114 0v.1a1.6 1.6 0 002.7 1.2l.1-.1a2 2 0 112.8 2.8l-.1.1a1.6 1.6 0 001.1 2.7h.2a2 2 0 110 4h-.1a1.6 1.6 0 00-1.5 1z"/></svg></button>
+  </div>
+</div>
+
+<main id="page"></main>
+<div id="overlays"></div>
+<div id="actionbar"></div>
+
+<script src="data/bible.js"></script>
+<script src="js/api.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui-helpers.js"></script>
+<script src="js/state.js"></script>
+<script src="js/scripture.js"></script>
+<script src="js/prayer-topics.js"></script>
+<script src="js/journals.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/view-reader.js"></script>
+<script src="js/view-nt.js"></script>
+<script src="js/view-prayer.js"></script>
+<script src="js/view-preachings.js"></script>
+<script src="js/view-worship.js"></script>
+<script src="js/view-books.js"></script>
+<script src="js/view-journals.js"></script>
+<script src="js/translations-live.js"></script>
+<script src="js/overlays.js"></script>
+<script src="js/settings.js"></script>
+<script src="js/chrome.js"></script>
+<script src="js/life-helpers.js"></script>
+<script src="js/view-home.js"></script>
+<script src="js/view-schedule.js"></script>
+<script src="js/view-food.js"></script>
+<script src="js/view-cardio.js"></script>
+<script src="js/view-gym.js"></script>
+<script src="js/view-piano.js"></script>
+<script src="js/view-languages.js"></script>
+<script src="js/view-money.js"></script>
+<script src="js/view-wishlist.js"></script>
+<script src="js/motion.js"></script>
+<script src="js/view-reminders.js"></script>
+<script src="js/notes-panel.js"></script>
+<script src="js/view-calc.js"></script>
+<script src="js/view-map.js"></script>
+<script src="js/view-route.js"></script>
+<script src="js/view-files.js"></script>
+<script src="js/lock.js"></script>
+<script src="js/start.js"></script>
+</body>
+</html>
